@@ -1,2 +1,2 @@
-# A10-MENU-GT
-a cool mod menu VERY EARLY IN DEV KINDA SUCKS
+# A10-MENU-LEGACY
+a cool mod menu LEGACY EDITION
